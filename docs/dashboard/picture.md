@@ -81,7 +81,8 @@ Game mode ignores them.
 
 Screen Off in the energy saving step is not offered, as it blanks the screen.
 Some TVs, such as those sold in Europe, ask on screen to confirm any other step
-but Auto, and go back to Auto if it is cancelled there.
+but Auto, and go back to Auto if it is cancelled there. Glasshouse recognises
+the energy warning on the UK CX and answers OK.
 While Gallery is on screen the picture is locked.
 
 ## On the TV
