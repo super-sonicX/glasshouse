@@ -948,6 +948,12 @@ outside LG's menu, put LG's "may increase energy consumption of this TV"
 prompt on screen. The new value held while the prompt waited (a minute and
 more), OK kept it, and Cancel set `auto`. No other picture setting raised it.
 
+The UK OLED65CX5LB (webOS 5.6.2, firmware 04.64.00) sent this modal from
+`com.webos.service.pqcontroller`. Its `setNotificationResult` close callback
+names `picture` and `["energySaving"]` under `launchParams.resetParam`. Its
+failure callback names the same category and key in a `resetSystemSettings`
+call. On Live TV the TV briefly reported Medium before going back to Auto.
+
 Aspect ratio, Just Scan and TruMotion are kept for each app, an HDMI input
 included (`com.webos.app.hdmi4`). LG's app reads them with the foreground app:
 `{category: 'aspectRatio', app_id, keys: ['arcPerApp', 'justScan']}` and

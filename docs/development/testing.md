@@ -157,6 +157,9 @@ source channel metadata separately from incoming audio. The web tab also
 rejects a late pre-change snapshot, removes stale controls after a failed read
 and restores them after a successful retry.
 
+`test-notifications.js` checks both energy warning formats against unrelated
+dialogs, including CX alerts that would reset more than one setting.
+
 `test-lgsettings.js` checks that picture writes refuse hidden settings and
 inactive choices, alongside locked rows and values outside the TV's range, and
 that a TV which describes none of its picture settings is offered none, and
